@@ -1,16 +1,29 @@
-# React + Vite
+ElectroVerse 2.0
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ElectroVerse 2.0 is an interactive electronics learning platform, designed to make electronics education more engaging, practical and accessible through technology.
 
-Currently, two official plugins are available:
+Live App
+https://electroverse-2-1.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
+• AI-powered tutor for help with electronics concepts
+• Virtual circuit lab for hands-on experimentation
+• Circuit analysis tools for studying how circuits behave
+• Component library for looking up electronic components
+• Quizzes to test your knowledge
+• Viva practice to prepare for oral exams
 
-## React Compiler
+Tech Stack
+• Node.js and Express
+• Google Gen AI SDK (@google/genai)
+• cors and dotenv
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Getting Started
+You need Node.js 22 or newer and a Gemini API key.
 
-## Expanding the ESLint configuration
+1. Download the project and open its folder.
+2. Run: npm install
+3. Create a .env file containing: GEMINI_API_KEY=your_api_key_here
+4. Run: node server.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Keep your .env file private.
