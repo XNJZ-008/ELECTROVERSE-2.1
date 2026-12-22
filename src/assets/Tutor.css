@@ -1,0 +1,144 @@
+
+.electro-tutor {
+  width: 100%;
+  min-height: 500px;
+  padding: 24px;
+  border: 1px solid rgba(0, 225, 255, .2);
+  border-radius: 16px;
+  background: #09131e;
+  color: #eaf7ff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.electro-tutor-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.electro-status {
+  color: #36e6b0;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.electro-tutor-heading h2 {
+  margin: 10px 0 5px;
+  font-size: 25px;
+}
+
+.electro-tutor-heading p {
+  color: #8296a8;
+  margin: 0;
+  font-size: 13px;
+}
+
+.electro-ai-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #00d9ff;
+  border-radius: 14px;
+  color: #00d9ff;
+  font-weight: bold;
+}
+
+.electro-chat {
+  flex: 1;
+  min-height: 280px;
+  max-height: 450px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.electro-message {
+  padding: 14px 17px;
+  border-radius: 12px;
+  max-width: 85%;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.electro-message.ai {
+  align-self: flex-start;
+  background: #122638;
+  border: 1px solid #1b4358;
+}
+
+.electro-message.user {
+  align-self: flex-end;
+  background: #073d4b;
+  border: 1px solid #087d91;
+}
+
+.electro-message-label {
+  font-size: 10px;
+  color: #00d9ff;
+  letter-spacing: 1.5px;
+}
+
+.electro-message p {
+  white-space: pre-wrap;
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+.electro-chat-form {
+  display: flex;
+  gap: 10px;
+}
+
+.electro-chat-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #24465a;
+  border-radius: 9px;
+  background: #0c1c2a;
+  color: white;
+  outline: none;
+}
+
+.electro-chat-form input:focus {
+  border-color: #00d9ff;
+}
+
+.electro-chat-form button {
+  padding: 0 22px;
+  border: 0;
+  border-radius: 9px;
+  background: #00bcd4;
+  color: #00141c;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.electro-chat-form button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.electro-tutor-footer {
+  color: #607c90;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .electro-tutor {
+    padding: 15px;
+  }
+
+  .electro-message {
+    max-width: 95%;
+  }
+
+  .electro-chat-form button {
+    padding: 0 12px;
+  }
+}
